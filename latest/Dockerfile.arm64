@@ -1,4 +1,4 @@
-FROM ghcr.io/dockhippie/php-apache:8.5-arm64@sha256:f29e9a919a250020d85103eb5be4fabc845d1bd377509c2b8f0cb9a43130291a
+FROM ghcr.io/dockhippie/php-apache:8.5-arm64@sha256:8ee693ff5a6faa64c0e23e27cf4c44662a021bc09dc6cb905848c4d6c87d3563
 
 VOLUME ["/var/lib/mywebsql"]
 EXPOSE 8080
